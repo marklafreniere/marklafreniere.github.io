@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mark Lafreniere · Program Manager</title>
+<meta name="claude:search" content="Interactive resume site for Mark Lafreniere, a program manager focused on enablement and autonomous vehicle operations. Visitors filter experience by theme, expand roles, and see headline metrics. Looks like a clean personal portfolio or online CV.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1a1c1f;--mute:#5d636b;--line:#e3e4e0;--acc:#0a66ff;--accsoft:#e6efff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111316;--card:#1a1d21;--ink:#eceef0;--mute:#9aa1a9;--line:#2a2e34;--acc:#6aa3ff;--accsoft:#1d2a40}}
+:root[data-theme="dark"]{--bg:#111316;--card:#1a1d21;--ink:#eceef0;--mute:#9aa1a9;--line:#2a2e34;--acc:#6aa3ff;--accsoft:#1d2a40}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:clamp(2rem,6vw,3rem);line-height:1.1;margin:0 0 6px;letter-spacing:-.02em}
+.role{font-size:1.1rem;color:var(--mute);margin:0 0 14px}
+.lead{max-width:60ch;margin:0 0 18px}
+.links a{display:inline-block;margin-right:10px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;font-size:.9rem;background:var(--card)}
+.links a:hover{border-color:var(--acc);color:var(--acc)}
+h2{font-size:1.25rem;margin:44px 0 14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:32px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.stat b{display:block;font-size:2rem;letter-spacing:-.02em;color:var(--acc)}
+.stat span{font-size:.85rem;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;font:inherit;font-size:.9rem;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#fff}
+.job{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.job button{all:unset;display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;box-sizing:border-box;padding:16px 18px;cursor:pointer}
+.job button:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+.job h3{margin:0;font-size:1.05rem}
+.job small{color:var(--mute)}
+.car{transition:transform .2s;color:var(--mute)}
+.job.open .car{transform:rotate(180deg)}
+.body{display:none;padding:0 18px 16px}
+.job.open .body{display:block}
+.b{padding:10px 0;border-top:1px solid var(--line)}
+.b.hide{display:none}
+.tag{display:inline-block;font-size:.7rem;background:var(--accsoft);color:var(--acc);border-radius:6px;padding:1px 7px;margin:4px 6px 0 0}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tools span{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:.9rem}
+footer{margin-top:48px;color:var(--mute);font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Mark Lafreniere</h1>
+<p class="role">Program Manager · Enablement &amp; Operational Excellence</p>
+<p class="lead">I build the programs, standards and playbooks that help cross-functional teams ship on time, with AI tools woven into how the work gets done. 10+ years driving operational excellence and cross-functional delivery in tech, most recently leading AV operations programs at Lyft. Based in Pennsylvania.</p>
+<div class="links"><a href="https://www.linkedin.com/in/marklafreniere/" target="_blank" rel="noopener">LinkedIn</a></div>
+
+<div class="stats">
+<div class="stat"><b data-n="150">0</b><span>certification documents led, 90% first-pass conformance</span></div>
+<div class="stat"><b data-n="85" data-s="%">0</b><span>cut in review-cycle time using AI (~38 to ~5.5 hours)</span></div>
+<div class="stat"><b data-n="71" data-s="%">0</b><span>financial utilization, up from 45% in one market (2020)</span></div>
+<div class="stat"><b data-n="200">0</b><span>employees reached by SOPs and work instructions</span></div>
+<div class="stat"><b data-n="27">0</b><span>markets, 85+ processes adopted, ~50% higher adherence</span></div>
+</div>
+
+<h2>Experience</h2>
+<p style="color:var(--mute);margin-top:-6px">Filter by theme, then expand a role.</p>
+<div class="chips" id="chips">
+<button class="chip" data-f="all" aria-pressed="true">All</button>
+<button class="chip" data-f="delivery" aria-pressed="false">Program delivery</button>
+<button class="chip" data-f="enable" aria-pressed="false">Enablement</button>
+<button class="chip" data-f="ai" aria-pressed="false">AI &amp; automation</button>
+<button class="chip" data-f="ops" aria-pressed="false">Operations</button>
+</div>
+
+<div class="job open">
+<button aria-expanded="true"><span><h3>Program Manager, Autonomous Vehicle Operational Excellence</h3><small>Lyft · Feb 2025 – Present</small></span><span class="car">▼</span></button>
+<div class="body">
+<div class="b" data-t="delivery"><span class="tag">Program delivery</span><br>Submitted 150 certification documents at 90% first-pass, and closed all 470 questions at 100% conformance.</div>
+<div class="b" data-t="delivery"><span class="tag">Program delivery</span><br>Implemented governance for Waymo certification (bi-weekly syncs, milestone tracking, escalation paths) across 8 cross-functional teams, each with a named owner.</div>
+<div class="b" data-t="delivery"><span class="tag">Program delivery</span><br>Led the review of 27 Partner Standards with structured feedback; exemptions avoided 4+ months of redesign.</div>
+<div class="b" data-t="delivery"><span class="tag">Program delivery</span><br>Expanded scope to international AV partner go-to-market builds and process implementation.</div>
+<div class="b" data-t="ai enable"><span class="tag">AI &amp; automation</span><span class="tag">Enablement</span><br>Built an AV partner SOP playbook with Claude, plus a 2-minute NotebookLM audio overview, to speed new-partner onboarding.</div>
+<div class="b" data-t="ai"><span class="tag">AI &amp; automation</span><br>Used Claude, ChatGPT and Gemini to cut the Partner Standards review cycle from ~38 to ~5.5 hours (~85% less effort), and built an AV standards prototype in 2 weeks instead of a planned 5.</div>
+</div></div>
+
+<div class="job">
+<button aria-expanded="false"><span><h3>Program &amp; Process Excellence Lead</h3><small>Lyft · May 2021 – Feb 2025</small></span><span class="car">▼</span></button>
+<div class="body">
+<div class="b" data-t="ops enable"><span class="tag">Operations</span><span class="tag">Enablement</span><br>Drove adoption of 85+ operational processes across 27 markets, increasing adherence by ~50%.</div>
+<div class="b" data-t="enable ops"><span class="tag">Enablement</span><span class="tag">Operations</span><br>Built fleet and global operations process standards with field subject-matter experts.</div>
+<div class="b" data-t="ops"><span class="tag">Operations</span><br>Created an audit standard that helped teams beat the 6.3% audit-rate target by up to ~4 points.</div>
+<div class="b" data-t="enable"><span class="tag">Enablement</span><br>Designed SOPs and work instructions reaching 200 employees.</div>
+<div class="b" data-t="delivery"><span class="tag">Program delivery</span><br>Managed the Jira roadmap, reporting and data analysis for cross-functional process initiatives tied to OKRs.</div>
+</div></div>
+
+<div class="job">
+<button aria-expanded="false"><span><h3>Fleet Lead</h3><small>Lyft · Jun 2018 – May 2021 · promoted from Fleet Coordinator and Specialist</small></span><span class="car">▼</span></button>
+<div class="body">
+<div class="b" data-t="ops"><span class="tag">Operations</span><br>Led a team of six in Philadelphia and Pittsburgh; raised Philadelphia financial utilization from 45% to 71% (2020).</div>
+<div class="b" data-t="ops"><span class="tag">Operations</span><br>Brought state inspections in-house and consolidated vendors: 87% service capture versus 59% fleet-wide.</div>
+<div class="b" data-t="ops"><span class="tag">Operations</span><br>Reported market performance to regional and global operations leadership, ending 2020 with 8 of 9 vehicle statuses under SLA.</div>
+<div class="b" data-t="ops"><span class="tag">Operations</span><br>Managed service, collision and recovery vendors; halved damage turn time and cut average purchase order cost 25%.</div>
+</div></div>
+
+<div class="job">
+<button aria-expanded="false"><span><h3>Community Associate &amp; Event Lead</h3><small>Lyft · Aug 2016 – Jun 2018</small></span><span class="car">▼</span></button>
+<div class="body">
+<div class="b" data-t="ops enable"><span class="tag">Operations</span><span class="tag">Enablement</span><br>Led 30 ambassadors in on-site activations and delivered driver training to boost process adoption.</div>
+</div></div>
+
+<div class="job">
+<button aria-expanded="false"><span><h3>Earlier experience</h3><small>StubHub · Vanguard · SEI Investments · 2010–2018</small></span><span class="car">▼</span></button>
+<div class="body">
+<div class="b" data-t="ops"><span class="tag">Operations</span><br><b>StubHub</b>, Field Operations Specialist (2016–2018) and Regional Coordinator (2013–2014): ran Northeast event-day operations; top performer selected for Super Bowl XLVIII, PGA Championship and US Open.</div>
+<div class="b" data-t="ops"><span class="tag">Operations</span><br><b>Vanguard</b>, Client Relationship Associate (2014–2016): advised clients in Retail Services and Education Savings (Series 6 &amp; 63).</div>
+<div class="b" data-t="ops"><span class="tag">Operations</span><br><b>SEI Investments</b>, Managed Accounts Operations Administrator (2010–2012): supported 17 money managers ($40B AUM).</div>
+</div></div>
+
+<h2>AI toolkit</h2>
+<div class="tools"><span>Claude</span><span>Claude Code</span><span>Gemini for Workspace</span><span>NotebookLM</span><span>ChatGPT</span><span>Lovable</span><span>Rovo</span><span>Airtable</span><span>Atlassian</span><span>BrightHire</span></div>
+
+<h2>Education</h2>
+<p style="margin-top:-6px">West Chester University · B.S. Business Administration, Marketing/Finance · Class of 2010</p>
+<footer>Built with Claude. Thanks for taking a look.</footer>
+</main>
+<script>
+document.querySelectorAll('.job button').forEach(function(b){b.addEventListener('click',function(){var j=b.parentNode,o=j.classList.toggle('open');b.setAttribute('aria-expanded',o)})});
+document.getElementById('chips').addEventListener('click',function(e){var c=e.target.closest('.chip');if(!c)return;var f=c.dataset.f;
+document.querySelectorAll('.chip').forEach(function(x){x.setAttribute('aria-pressed',x===c)});
+document.querySelectorAll('.job').forEach(function(j){var any=false;j.querySelectorAll('.b').forEach(function(b){var show=f==='all'||b.dataset.t.split(' ').indexOf(f)>-1;b.classList.toggle('hide',!show);if(show)any=true});j.style.display=any?'':'none';if(f!=='all'&&any){j.classList.add('open')}})});
+(function(){var els=document.querySelectorAll('[data-n]');var run=function(){els.forEach(function(el){var n=+el.dataset.n,s=el.dataset.s||'',t0=null;function st(t){if(!t0)t0=t;var p=Math.min((t-t0)/1100,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(st)}requestAnimationFrame(st)})};
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(en){if(en[0].isIntersecting){run();io.disconnect()}});io.observe(els[0])}else{els.forEach(function(el){el.textContent=el.dataset.n+(el.dataset.s||'')})}})();
+</script>
+</body>
+</html>
